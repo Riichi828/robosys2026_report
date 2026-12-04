@@ -11,7 +11,8 @@
 
 ```bash
 $ git clone [https://github.com/Riichi828/robosys2026_report.git](https://github.com/Riichi828/robosys2026_report.git)
-$cd robosys2026_report$ chmod +x deg rad test.bash
+$ cd robosys2026_report
+$ chmod +x deg rad test.bash
 ```
 
 ## 使用方法

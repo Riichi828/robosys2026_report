@@ -1,5 +1,5 @@
 #!/bin/bash
-# SPDX-FileCopyrightText:2026 Riichi Yamada
+# SPDX-FileCopyrightText: 2026 Riichi Yamada
 # SPDX-License-Identifier: BSD-3-Clause
 
 ng () {
